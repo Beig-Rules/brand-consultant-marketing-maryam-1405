@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مریم حسینی | مشاور بازاریابی دیجیتال</title>
+<style>
+:root{--bg:#0a0a0a;--fg:#f5f5f5;--muted:#aaa;--accent:#fff;--border:#2a2a2a;--card:#111}
+body.light{--bg:#fafafa;--fg:#111;--muted:#555;--accent:#000;--border:#e5e5e5;--card:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,Tahoma,"Vazirmatn",sans-serif;background:var(--bg);color:var(--fg);line-height:1.75}
+.container{max-width:1000px;margin:auto;padding:1.5rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 0;border-bottom:1px solid var(--border)}
+nav a{color:var(--fg);text-decoration:none;margin-right:1.5rem}
+.hero{padding:5rem 0 3rem;text-align:center}
+.hero h1{font-size:3rem;font-weight:700}
+.hero .role{font-size:1.3rem;color:var(--muted);margin:0.5rem 0 1.5rem}
+.section{margin:3rem 0}
+.section h2{font-size:1.8rem;margin-bottom:1.5rem;border-bottom:1px solid var(--border);padding-bottom:0.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem}
+.btn{background:var(--accent);color:var(--bg);padding:0.9rem 1.8rem;text-decoration:none;border-radius:8px;font-weight:600;display:inline-block}
+.toggle{background:none;border:1px solid var(--border);color:inherit;padding:0.5rem 1rem;border-radius:6px;cursor:pointer}
+footer{text-align:center;padding:2rem 0;color:var(--muted);border-top:1px solid var(--border);margin-top:3rem}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<strong>مریم حسینی</strong>
+<nav>
+<a href="#services">خدمات</a>
+<a href="#about">درباره</a>
+<a href="#contact">تماس</a>
+</nav>
+<button class="toggle" id="theme">تم روشن</button>
+</header>
+<section class="hero">
+<h1>مریم حسینی</h1>
+<p class="role">مشاور بازاریابی دیجیتال و رشد کسب‌وکار</p>
+<p>کمک به کسب‌وکارهای ایرانی برای رشد پایدار با استراتژی داده‌محور</p>
+<a href="#contact" class="btn" style="margin-top:1.5rem">مشاوره رایگان</a>
+</section>
+<section id="services" class="section">
+<h2>خدمات</h2>
+<div class="grid">
+<div class="card"><h3>استراتژی محتوا</h3><p>طراحی تقویم محتوایی که فروش می‌کند</p></div>
+<div class="card"><h3>تبلیغات هدفمند</h3><p>بهینه‌سازی کمپین‌های اینستاگرام و گوگل</p></div>
+<div class="card"><h3>رشد محصول</h3><p>استراتژی وارد بازار و افزایش فروش</p></div>
+</div>
+</section>
+<section id="about" class="section">
+<h2>درباره من</h2>
+<p>بیش از ۷ سال تجربه در بازاریابی دیجیتال برای برندهای ایرانی. کمک به بیش از ۵۰ کسب‌وکار برای افزایش فروش بدون اعتماد به تبلیغات گران.</p>
+</section>
+<section id="contact" class="section">
+<h2>تماس</h2>
+<p>ایمیل: maryam@example.com<br>لینکدین: linkedin.com/in/maryam-hosseini</p>
+<a href="mailto:maryam@example.com" class="btn">ارسال پیام</a>
+</section>
+<footer>&copy; ۱۴۰۵ مریم حسینی — تهران</footer>
+</div>
+<script>
+document.getElementById('theme').onclick=function(){document.body.classList.toggle('light');this.textContent=document.body.classList.contains('light')?'تم تیره':'تم روشن'};
+</script>
+</body>
+</html>
